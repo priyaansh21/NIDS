@@ -1,0 +1,422 @@
+INFO:     Started server process [28240]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:18562 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:28340 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:18762 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:52043 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:26610 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:47882 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:62532 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:50334 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:9297 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:38954 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 244, in run_asgi
+    result = await self.app(self.scope, self.asgi_receive, self.asgi_send)  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 77, in __call__
+    await self.app(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\routing.py", line 364, in handle
+    await self.app(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\routing.py", line 97, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\routing.py", line 95, in app
+    await func(session)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\fastapi\routing.py", line 384, in app
+    await dependant.call(**solved_result.values)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\backend\main.py", line 96, in stream
+    await websocket.send_json({"type": "bootstrap", "metrics": app.state.controller.get_runtime_metrics()})
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\websockets.py", line 174, in send_json
+    text = json.dumps(data, separators=(",", ":"), ensure_ascii=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "C:\Python312\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type datetime is not JSON serializable
+INFO:     connection open
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:11352 - "WebSocket /ws/stream?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3Njc0MjQwMH0.01o-f-oKmy48kvwH4_gi9s-jycZT3J4F6A2XiNXHeBI" [accepted]
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\uvicorn\protocols\websockets\websockets_impl.py", line 244, in run_asgi
+    result = await self.app(self.scope, self.asgi_receive, self.asgi_send)  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 77, in __call__
+    await self.app(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\routing.py", line 364, in handle
+    await self.app(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\routing.py", line 97, in app
+    await wrap_app_handling_exceptions(app, session)(scope, receive, send)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\routing.py", line 95, in app
+    await func(session)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\fastapi\routing.py", line 384, in app
+    await dependant.call(**solved_result.values)
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\backend\main.py", line 96, in stream
+    await websocket.send_json({"type": "bootstrap", "metrics": app.state.controller.get_runtime_metrics()})
+  File "C:\PROJECTS (DO NOT DELETE)\MINI PROJECT\nids_project\.venv\Lib\site-packages\starlette\websockets.py", line 174, in send_json
+    text = json.dumps(data, separators=(",", ":"), ensure_ascii=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "C:\Python312\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type datetime is not JSON serializable
+INFO:     connection open
+INFO:     connection closed
+2026-04-21 01:03:23,460 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:23,521 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:23,585 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:23,664 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:23,728 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:23,792 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:23,856 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:23,953 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,021 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,133 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,221 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,286 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,350 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,430 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,510 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,574 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,638 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,718 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,782 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,845 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:24,941 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,022 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,100 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,212 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,317 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,397 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,477 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,556 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,623 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,700 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,795 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,859 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:25,938 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,018 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,097 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,193 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,257 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,353 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,448 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,528 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,607 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,686 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,750 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,831 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,894 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:26,974 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,038 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,125 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,181 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,260 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,326 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,403 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,466 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,554 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,659 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,798 | WARNING | backend.controller | [CRITICAL] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:27,932 | WARNING | backend.controller | [CRITICAL] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:28,011 | WARNING | backend.controller | [CRITICAL] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:28,104 | WARNING | backend.controller | [CRITICAL] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:28,181 | WARNING | backend.controller | [CRITICAL] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:28,259 | WARNING | backend.controller | [CRITICAL] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:28,350 | WARNING | backend.controller | [CRITICAL] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:28,429 | WARNING | backend.controller | [CRITICAL] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:28,506 | WARNING | backend.controller | [CRITICAL] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:28,717 | WARNING | backend.controller | [CRITICAL] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:29,196 | WARNING | backend.controller | [CRITICAL] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:29,798 | WARNING | backend.controller | [CRITICAL] syn_flood 10.0.2.24 -> 10.0.4.10 (UDP)
+2026-04-21 01:03:31,408 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:31,510 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:31,581 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:31,660 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:31,754 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:31,851 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:32,005 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:32,087 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:32,150 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:32,235 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:32,309 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:32,392 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:32,526 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:32,675 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:33,659 | WARNING | backend.controller | [HIGH] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:33,738 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:33,846 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:33,982 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:34,147 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:34,237 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:34,315 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:34,401 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:34,490 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:34,574 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:34,657 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:34,742 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:34,832 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:34,916 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:35,096 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:35,350 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:35,453 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:35,581 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:35,978 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:36,297 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:36,737 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:36,806 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:36,942 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:37,057 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:37,196 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:37,340 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:37,485 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:37,635 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:44,505 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:44,585 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:44,664 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:44,806 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:44,953 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:45,050 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:45,146 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:45,288 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:45,359 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:45,441 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:45,512 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:45,591 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:45,670 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:45,760 | WARNING | backend.controller | [HIGH] icmp_flood 145.14.145.22 -> 10.0.4.10 (ICMP)
+2026-04-21 01:03:49,770 | WARNING | backend.controller | [HIGH] port_scan 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:49,849 | WARNING | backend.controller | [HIGH] port_scan 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:49,945 | WARNING | backend.controller | [HIGH] port_scan 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:50,151 | WARNING | backend.controller | [HIGH] port_scan 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:50,328 | WARNING | backend.controller | [HIGH] port_scan 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:50,519 | WARNING | backend.controller | [HIGH] port_scan 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:50,693 | WARNING | backend.controller | [HIGH] port_scan 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:50,877 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:50,957 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:51,036 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:51,115 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:51,296 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:51,486 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:51,676 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:51,755 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:52,603 | WARNING | backend.controller | [CRITICAL] syn_flood 172.16.5.33 -> 10.0.4.10 (TCP)
+2026-04-21 01:03:52,772 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:52,841 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:52,925 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:52,988 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,083 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,178 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,257 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,336 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,420 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,532 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,611 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,706 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,785 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,864 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:53,932 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,011 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,091 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,154 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,249 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,312 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,391 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,476 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,539 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,633 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,713 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,808 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,903 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:54,987 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:55,082 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:55,415 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:55,798 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:56,136 | WARNING | backend.controller | [HIGH] syn_flood 185.220.101.4 -> 10.0.4.11 (TCP)
+2026-04-21 01:03:56,662 | WARNING | backend.controller | [CRITICAL] syn_flood 10.0.1.12 -> 10.0.4.10 (UDP)
+2026-04-21 01:03:57,180 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:57,271 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:57,367 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:57,446 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:57,525 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:57,604 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:57,686 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:57,768 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:57,849 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:57,924 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,003 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,099 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,176 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,243 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,339 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,419 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,514 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,610 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,716 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,795 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,883 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:58,954 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:59,034 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:59,113 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:59,214 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:59,291 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:59,371 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:03:59,451 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:00,432 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:00,527 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:00,625 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:00,708 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:00,798 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:00,877 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:00,960 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:01,055 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:01,139 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:01,214 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:01,313 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:01,409 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:01,470 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:01,772 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:02,190 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:02,573 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:02,652 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:02,732 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:02,829 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:02,906 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:02,986 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:03,053 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:03,148 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:03,227 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:03,323 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:03,403 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:03,507 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:03,618 | WARNING | backend.controller | [CRITICAL] brute_force 44.195.16.4 -> 10.0.4.20 (TCP)
+2026-04-21 01:04:06,476 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:06,556 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:06,647 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:06,735 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:06,831 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:06,926 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:07,006 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:07,102 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:07,214 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:07,305 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:07,389 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:07,468 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:07,564 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:07,645 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:07,733 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:07,813 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:08,015 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:08,530 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:08,836 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,024 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,104 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,185 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,283 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,384 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,460 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,560 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,671 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,767 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,835 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:09,946 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:10,025 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:10,136 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:10,224 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:10,305 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:10,394 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:10,490 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:10,603 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:10,696 | WARNING | backend.controller | [HIGH] syn_flood 45.77.201.10 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:10,789 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:10,902 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.118 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:11,010 | WARNING | backend.controller | [HIGH] syn_flood 198.51.100.27 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:11,113 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)
+2026-04-21 01:04:11,212 | WARNING | backend.controller | [HIGH] syn_flood 203.0.113.45 -> 10.0.4.10 (TCP)

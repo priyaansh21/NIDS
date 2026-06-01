@@ -1,0 +1,16 @@
+INFO:     127.0.0.1:20463 - "OPTIONS /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20463 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20463 - "OPTIONS /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3364 - "OPTIONS /get-logs?limit=160 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19756 - "OPTIONS /alerts?limit=40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1892 - "OPTIONS /attack-history?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53413 - "OPTIONS /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20463 - "OPTIONS /capture-state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9443 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1892 - "GET /attack-history?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:20463 - "GET /capture-state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53413 - "GET /auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3364 - "GET /get-logs?limit=160 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19756 - "GET /alerts?limit=40 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:19756 - "OPTIONS /start-capture HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3364 - "POST /start-capture HTTP/1.1" 200 OK
